@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "creator-review-room",
+  "version": "0.1.0",
+  "description": "Organize video version notes, timestamped feedback, subtitle context, revision queues, rights windows, and client approvals without uploading media.",
+  "homepage": "https://creator-review-room.defcronyke.workers.dev",
+  "repository": "https://github.com/gptenv/creator-review-room",
+  "license": "MIT",
+  "keywords": ["video", "creator", "editing", "review", "captions", "workflow"],
+  "extensions": {"com": {"openai": {"interface": {"displayName": "Creator Review Room", "shortDescription": "Organize video revisions and client approvals", "longDescription": "Compare supplied asset metadata, map timestamped notes to captions, prioritize revision work, check usage windows, and draft client handoffs. Media files stay with you.", "developerName": "gptenv", "category": "productivity", "capabilities": ["Manage video review workflows", "Organize timestamped feedback", "Prepare client handoffs"]}}}}
+}

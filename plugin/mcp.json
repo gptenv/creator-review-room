@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "creator-review-room": {
+      "type": "streamable-http",
+      "url": "https://creator-review-room.defcronyke.workers.dev/mcp",
+      "extensions": {"com": {"openai": {"auth": {"type": "none"}}}}
+    }
+  }
+}
